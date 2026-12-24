@@ -1,0 +1,28 @@
+# Flutter / Dart build artifacts
+.dart_tool/
+build/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+Source-Code/.dart_tool/
+Source-Code/build/
+Source-Code/.flutter-plugins
+Source-Code/.flutter-plugins-dependencies
+Source-Code/android/local.properties
+Source-Code/android/.gradle/
+Source-Code/android/captures/
+Source-Code/android/gradlew
+Source-Code/android/gradlew.bat
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Release binaries & local logs
+*.apk
+*.aab
+*.exe
+*.log
